@@ -1,0 +1,6 @@
+{
+  "name": "THE LAST ELEVATOR — ลิฟต์เที่ยวสุดท้าย",
+  "description": "เกมสืบสวนระทึกขวัญ บริหารทรัพยากร และตัดสินชะตากรรมผู้โดยสารในลิฟต์โรงแรมกะดึก สไตล์ Dark Pixel Art",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
